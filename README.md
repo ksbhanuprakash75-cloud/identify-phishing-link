@@ -1,5 +1,7 @@
 # PhishLens Awareness Lab
 
+[Open the live PhishLens Awareness Lab demo](https://phishlens-awareness-lab-20261211.windyplume1024.chatgpt.site)
+
 A browser-based phishing awareness simulator for cybersecurity demonstrations.
 
 ## Features
